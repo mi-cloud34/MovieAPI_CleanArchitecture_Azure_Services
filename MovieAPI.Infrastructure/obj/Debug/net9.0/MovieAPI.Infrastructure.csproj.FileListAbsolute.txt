@@ -1,0 +1,4 @@
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.Infrastructure\obj\Debug\net9.0\MovieAPI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.Infrastructure\obj\Debug\net9.0\MovieAPI.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.Infrastructure\obj\Debug\net9.0\MovieAPI.Infrastructure.AssemblyInfo.cs
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.Infrastructure\obj\Debug\net9.0\MovieAPI.Infrastructure.csproj.CoreCompileInputs.cache

@@ -1,0 +1,12 @@
+.azure
+.vs/
+# Ignore appsettings files for AppHost and WebAPI
+MovieAPI.AppHost/appsettings*.json
+MovieAPI.WebAPI/appsettings*.json
+MovieAPI.AppHost/appsettings.Development*.json
+MovieAPI.WebAPI/appsettings.Production*.json
+MovieAPI.AppHost/appsettings.Production*.json
+MovieAPI.WebAPI/appsettings.Development*.json
+**/appsettings.Production.json
+**/appsettings.Development.json
+**/appsettings.*.json

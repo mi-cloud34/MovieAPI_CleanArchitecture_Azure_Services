@@ -1,0 +1,15 @@
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\bin\Debug\net9.0\Core.Application.deps.json
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\bin\Debug\net9.0\Core.Application.dll
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\bin\Debug\net9.0\Core.Application.pdb
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\bin\Debug\net9.0\Core.CrossCuttingConcerns.dll
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\bin\Debug\net9.0\Core.CrossCuttingConcerns.pdb
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\obj\Debug\net9.0\Core.Application.csproj.AssemblyReference.cache
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\obj\Debug\net9.0\Core.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\obj\Debug\net9.0\Core.Application.AssemblyInfoInputs.cache
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\obj\Debug\net9.0\Core.Application.AssemblyInfo.cs
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\obj\Debug\net9.0\Core.Application.csproj.CoreCompileInputs.cache
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\obj\Debug\net9.0\Core.App.01B2A2D7.Up2Date
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\obj\Debug\net9.0\Core.Application.dll
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\obj\Debug\net9.0\refint\Core.Application.dll
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\obj\Debug\net9.0\Core.Application.pdb
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.Application\obj\Debug\net9.0\ref\Core.Application.dll

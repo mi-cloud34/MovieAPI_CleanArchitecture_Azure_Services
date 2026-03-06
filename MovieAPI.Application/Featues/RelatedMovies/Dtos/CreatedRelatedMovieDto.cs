@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace MovieAPI.Application.Featues.RelatedMovies.Dtos
+{
+    public class CreatedRelatedMovieDto
+    {
+        public int RelatedMovieId { get; set; }
+        public int MovieId { get; set; }
+        public double SimilarityScore { get; set; }
+    }
+}

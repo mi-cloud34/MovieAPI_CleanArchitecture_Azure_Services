@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.0.0" />
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.0" />
+    <PackageReference Include="Azure.Storage.Blobs" Version="12.27.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
+    <PackageReference Include="Microsoft.Azure.ServiceBus" Version="5.2.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="9.0.13" />
+    <PackageReference Include="Microsoft.ML" Version="5.0.0" />
+    <PackageReference Include="Microsoft.SemanticKernel" Version="1.72.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Core\Core.Application\Core.Application.csproj" />
+    <ProjectReference Include="..\Core\Core.FileStorage\Core.FileStorage.csproj" />
+    <ProjectReference Include="..\Core\Core.Mailing\Core.Mailing.csproj" />
+    <ProjectReference Include="..\Core\Core.Persistence\Core.Persistence.csproj" />
+    <ProjectReference Include="..\Core\Core.Security\Core.Security.csproj" />
+    <ProjectReference Include="..\MovieAPI.Domain\MovieAPI.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Featues\Tags\Commands\UpdateTag\" />
+  </ItemGroup>
+
+</Project>

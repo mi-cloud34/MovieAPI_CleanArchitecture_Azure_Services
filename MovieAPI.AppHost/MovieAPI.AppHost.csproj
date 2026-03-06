@@ -1,0 +1,46 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Sdk Name="Aspire.AppHost.Sdk" Version="9.5.0" />
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>91b68ccf-14da-4856-b9bc-e17d74686e2d</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="appsettings.Development.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="appsettings.Production.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="9.5.0" />
+	  <PackageReference Include="Aspire.Hosting.AppHost" Version="9.5.0" />
+	  <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="9.0.0" />
+	  <PackageReference Include="Aspire.Hosting.Redis" Version="9.0.0" />
+	  <PackageReference Include="Aspire.Hosting.Azure.ServiceBus" Version="9.0.0" />
+	  <PackageReference Include="Aspire.Hosting.Azure.ApplicationInsights" Version="9.0.0" />
+	  	<PackageReference Include="Aspire.Npgsql" Version="9.2.0" />	  
+	  <PackageReference Include="Aspire.Azure.Messaging.ServiceBus" Version="9.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MovieAPI.WebAPI\MovieAPI.WebAPI.csproj" />
+  </ItemGroup>
+
+</Project>

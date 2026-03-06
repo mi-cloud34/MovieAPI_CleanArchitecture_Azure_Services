@@ -1,0 +1,15 @@
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\bin\Debug\net9.0\Core.FileStorage.deps.json
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\bin\Debug\net9.0\Core.FileStorage.dll
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\bin\Debug\net9.0\Core.FileStorage.pdb
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\bin\Debug\net9.0\Core.Persistence.dll
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\bin\Debug\net9.0\Core.Persistence.pdb
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\obj\Debug\net9.0\Core.FileStorage.csproj.AssemblyReference.cache
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\obj\Debug\net9.0\Core.FileStorage.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\obj\Debug\net9.0\Core.FileStorage.AssemblyInfoInputs.cache
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\obj\Debug\net9.0\Core.FileStorage.AssemblyInfo.cs
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\obj\Debug\net9.0\Core.FileStorage.csproj.CoreCompileInputs.cache
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\obj\Debug\net9.0\Core.Fil.661DD2C2.Up2Date
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\obj\Debug\net9.0\Core.FileStorage.dll
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\obj\Debug\net9.0\refint\Core.FileStorage.dll
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\obj\Debug\net9.0\Core.FileStorage.pdb
+C:\Users\mesut\source\repos\MovieAPI\Core\Core.FileStorage\obj\Debug\net9.0\ref\Core.FileStorage.dll

@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Movie\Promt\MovieSummary.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Category\Promt\" />
+  </ItemGroup>
+
+</Project>

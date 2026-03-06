@@ -1,0 +1,10 @@
+You are a movie recommendation expert.
+
+Selected movie:
+{{$selectedMovie}}
+
+Related movies:
+{{$relatedMovies}}
+
+Explain why these movies are similar.
+Write in Turkish.

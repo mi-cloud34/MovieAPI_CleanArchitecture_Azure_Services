@@ -1,0 +1,7 @@
+﻿You are a professional movie critic.
+
+Movie:
+{{$title}}
+{{$description}}
+
+Write a short cinematic summary in Turkish.

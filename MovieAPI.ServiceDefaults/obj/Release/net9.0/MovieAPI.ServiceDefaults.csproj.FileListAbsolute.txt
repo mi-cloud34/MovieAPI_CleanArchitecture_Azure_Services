@@ -1,0 +1,12 @@
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\bin\Release\net9.0\MovieAPI.ServiceDefaults.deps.json
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\bin\Release\net9.0\MovieAPI.ServiceDefaults.dll
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\bin\Release\net9.0\MovieAPI.ServiceDefaults.pdb
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\obj\Release\net9.0\MovieAPI.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\obj\Release\net9.0\MovieAPI.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\obj\Release\net9.0\MovieAPI.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\obj\Release\net9.0\MovieAPI.ServiceDefaults.AssemblyInfo.cs
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\obj\Release\net9.0\MovieAPI.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\obj\Release\net9.0\MovieAPI.ServiceDefaults.dll
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\obj\Release\net9.0\refint\MovieAPI.ServiceDefaults.dll
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\obj\Release\net9.0\MovieAPI.ServiceDefaults.pdb
+C:\Users\mesut\source\repos\MovieAPI\MovieAPI.ServiceDefaults\obj\Release\net9.0\ref\MovieAPI.ServiceDefaults.dll
